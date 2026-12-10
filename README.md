@@ -36,7 +36,7 @@ The correct label is Shih-Tzu. DenseNet121 says Tibetan terrier, ResNet50 says S
 ## What the scores mean
 
 - Insertion AUC starts from a blank image and adds the hottest pixels first. A good heatmap makes confidence rise quickly, so higher is better.
-- Deletion AUC removes the hottest pixels first. A good heatmap makes confidence fall quickly, so lower is better. Section 6 of the notebook says the opposite. The table above follows the [RISE paper](https://arxiv.org/abs/1806.07421), which introduced the metric.
+- Deletion AUC removes the hottest pixels first. A good heatmap makes confidence fall quickly, so lower is better. The metric comes from the [RISE paper](https://arxiv.org/abs/1806.07421).
 - Average drop masks the image with the heatmap and measures how much confidence is lost.
 
 Each network explains its own top prediction, and the heatmaps come from its last convolutional stage (`denseblock4`, `layer4[-1]` and `features[28]`). With only four images, small gaps in the table may be down to chance.
