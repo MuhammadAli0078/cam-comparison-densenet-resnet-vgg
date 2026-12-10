@@ -1,0 +1,8 @@
+torch
+torchvision
+torchcam
+pandas
+pillow
+numpy
+matplotlib
+notebook
